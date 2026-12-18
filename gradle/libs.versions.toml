@@ -9,7 +9,7 @@ activityCompose = "1.13.0"
 kotlin = "2.2.10"
 composeBom = "2026.02.01"
 # firebase
-firebase-bom = "35.3.0"
+firebase-bom = "33.9.0"
 coroutines-play-services = "1.11.0"
 
 [libraries]
