@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "819576493603",
+    "project_id": "xuzi-d1423",
+    "storage_bucket": "xuzi-d1423.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819576493603:android:8028fc3b84588f7aaec396",
+        "android_client_info": {
+          "package_name": "com.example.praktikum12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJneeX2RG2NAKXV3C1V96oW4dIcyVcaLc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
