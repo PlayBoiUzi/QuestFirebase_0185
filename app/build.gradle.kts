@@ -63,4 +63,6 @@ dependencies {
     //viewmodel
     implementation(libs.lifecycle.viewmodel.compose)
     implementation(libs.lifecycle.runtime.compose)
+    //icons
+    implementation("androidx.compose.material:material-icons-extended")
 }
