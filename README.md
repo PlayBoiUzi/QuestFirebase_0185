@@ -10,21 +10,11 @@ Repositori ini dikembangkan untuk memenuhi tugas Praktikum Pengembangan Aplikasi
 
 ## Fitur & Screenshot Operasi Aplikasi
 
-### 1. Halaman Utama (Home & Daftar Siswa)
-Menampilkan daftar data siswa yang berhasil dimuat dari Cloud Firestore (`Whildan`, `Bekasi`, `82144982946`).
-![Halaman Home](HalamanHome.kt.png)
+<img width="395" height="859" alt="Screenshot 2026-12-25 175010" src="https://github.com/user-attachments/assets/84195ed5-9263-4bfa-b9a3-4827a2ad6291" />
+<img width="388" height="854" alt="Screenshot 2026-12-25 174938" src="https://github.com/user-attachments/assets/ff7d31eb-b237-4825-8669-822eef7c5b3f" />
+<img width="395" height="851" alt="Screenshot 2026-12-25 174921" src="https://github.com/user-attachments/assets/77142578-62d2-45b2-a0f0-a39c51d4c82f" />
+<img width="398" height="857" alt="Screenshot 2026-12-25 174906" src="https://github.com/user-attachments/assets/71bb6b11-9d28-4614-9765-309cb6734f6a" />
 
-### 2. Halaman Tambah Data (Entry Siswa)
-Menampilkan form input `OutlinedTextField` untuk nama, alamat, dan nomor telepon.
-![Halaman Entry](HalamanEntry.kt.png)
-
-### 3. Halaman Detail Siswa
-Menampilkan detail data siswa terpilih beserta opsi tombol hapus data.
-![Halaman Detail](HalamanDetail.kt.png)
-
-### 4. Halaman Edit Siswa
-Menampilkan form edit data siswa yang telah terisi sebelumnya untuk diperbarui.
-![Halaman Edit](HalamanEdit.kt.png)
 
 ---
 
