@@ -1,43 +1,34 @@
 # QuestFirebase_0185 - Aplikasi Pengelolaan Data Siswa
 
-Repositori ini dikembangkan untuk memenuhi tugas Praktikum Pengembangan Aplikasi Mobile (Firebase / Retrofit API & Jetpack Compose).
+Repositori ini dikembangkan untuk memenuhi tugas Praktikum Pengembangan Aplikasi Mobile (Firebase / Cloud Firestore & Jetpack Compose).
 
 ## Anggota / Identitas
-- **Nama Proyek:** praktikum10 / QuestFirebase_0185
-- **Platform:** Android (Jetpack Compose, Material 3, MVVM Architecture, Navigation)
+- **Nama Proyek:** QuestFirebase_0185
+- **Platform:** Android (Jetpack Compose, Material 3, MVVM Architecture, Navigation, Firebase Firestore)
 
 ---
 
-## Fitur Aplikasi
-1. **Halaman Utama (Home Screen):** Menampilkan daftar siswa dari server/database dengan menggunakan `LazyColumn` dan `Card`. Dilengkapi dengan tombol navigasi tambah data (`FloatingActionButton`) dan aksi klik item untuk melihat detail/edit.
-2. **Halaman Tambah Siswa (Entry Screen):** Form input untuk menambahkan data siswa baru (Nama, Alamat, Telpon) dengan validasi form secara *real-time*.
-3. **Halaman Detail Siswa (Detail Screen):** Menampilkan informasi lengkap data siswa terpilih beserta opsi untuk menghapus data.
-4. **Halaman Edit Siswa (Edit Screen):** Memungkinkan pengguna memperbarui informasi data siswa yang sudah ada.
+## Fitur & Screenshot Operasi Aplikasi
+
+### 1. Halaman Utama (Home & Daftar Siswa)
+Menampilkan daftar data siswa yang berhasil dimuat dari Cloud Firestore (`Whildan`, `Bekasi`, `82144982946`).
+![Halaman Home](HalamanHome.kt.png)
+
+### 2. Halaman Tambah Data (Entry Siswa)
+Menampilkan form input `OutlinedTextField` untuk nama, alamat, dan nomor telepon.
+![Halaman Entry](HalamanEntry.kt.png)
+
+### 3. Halaman Detail Siswa
+Menampilkan detail data siswa terpilih beserta opsi tombol hapus data.
+![Halaman Detail](HalamanDetail.kt.png)
+
+### 4. Halaman Edit Siswa
+Menampilkan form edit data siswa yang telah terisi sebelumnya untuk diperbarui.
+![Halaman Edit](HalamanEdit.kt.png)
 
 ---
 
-## Dokumentasi Screenshot Operasi Aplikasi
-> *Catatan: Pastikan emulator/perangkat berjalan dan semua operasi CRUD (Create, Read, Update, Delete) teruji dengan sukses.*
-
-1. **Screenshot Halaman Utama (Home & Daftar Siswa)**
-   - Menampilkan daftar data siswa yang berhasil dimuat.
-   - *File screenshot referensi:* `HalamanHome.kt.png`
-
-2. **Screenshot Halaman Tambah Data (Entry Siswa)**
-   - Menampilkan form input `OutlinedTextField` untuk nama, alamat, dan nomor telepon.
-   - *File screenshot referensi:* `HalamanEntry.kt.png`
-
-3. **Screenshot Halaman Detail Siswa**
-   - Menampilkan detail data siswa beserta tombol hapus data.
-   - *File screenshot referensi:* `HalamanDetail.kt.png`
-
-4. **Screenshot Halaman Edit Siswa**
-   - Menampilkan form edit data siswa yang telah terisi sebelumnya.
-   - *File screenshot referensi:* `HalamanEdit.kt.png`
-
----
-
-## Riwayat Commit Git (29 Commit)
+## Riwayat Commit Git (31 Commit)
 Repositori ini memiliki lebih dari 20 commit dengan pesan berbahasa Indonesia:
 1. `Inisialisasi proyek awal praktikum 10`
 2. `Menambahkan dependensi Retrofit dan kotlinx.serialization di gradle`
@@ -68,3 +59,5 @@ Repositori ini memiliki lebih dari 20 commit dengan pesan berbahasa Indonesia:
 27. `Membuat komponen DaftarSiswa dan ItemSiswa dengan aksi klik`
 28. `Membuat HalamanEntry dengan FormTambahSiswa dan tombol submit`
 29. `Memperbaiki error resource loading_img.xml, tema, dan verifikasi build sukses`
+30. `Mengonfigurasi Firebase Firestore dan google-services.json untuk proyek Xuzi`
+31. `Menghapus google-services.json dari pelacakan git dan memperbarui .gitignore`
